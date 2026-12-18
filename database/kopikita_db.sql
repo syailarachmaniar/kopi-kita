@@ -4,8 +4,8 @@
 -- Import   : phpMyAdmin > Import > pilih file ini
 -- Akun     : admin/admin123 | kasir/kasir123 | pelanggan/pelanggan123
 -- ============================================================
-CREATE DATABASE IF NOT EXISTS kopikita_db CHARACTER SET utf8mb4 COLLATE utf8mb4_unicode_ci;
-USE kopikita_db;
+-- CREATE DATABASE IF NOT EXISTS kopikita_db CHARACTER SET utf8mb4 COLLATE utf8mb4_unicode_ci;
+-- USE kopikita_db;
 SET NAMES utf8mb4;
 SET FOREIGN_KEY_CHECKS = 0;
 DROP TABLE IF EXISTS newsletter_subscribers, gallery_images, sales, order_details, orders, products, categories, customers, users;
